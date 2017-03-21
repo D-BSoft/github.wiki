@@ -15,3 +15,4 @@ Use Case :
 3. Create Teams and assign members to team.
 4. Create Repository.
 6. Add teams to repository.
+7. Add collaborators.
